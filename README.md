@@ -42,11 +42,11 @@
 
 Shared guts behind the apps above.
 
+**[shell-core](https://github.com/lockyc/shell-core)** — The shared Tauri app-shell + release tooling for a family of macOS Tauri apps
+
 **[chrome-core](https://github.com/lockyc/chrome-core)** — The shared sidebar UI for the warden, curator, lector, and flotilla apps — the grouped tab rows, resize-drag and density styling, written once as framework-free CSS + vanilla JS the apps embed at build time.
 
-**[shell-core](https://github.com/lockyc/shell-core)** — The shared Tauri app-shell + release tooling for warden, curator, lector, and flotilla
-
-**[config-core](https://github.com/lockyc/config-core)** — The shared config primitives behind warden, curator, lector and flotilla — house-formats each app's TOML config, edits windows, groups and tabs while preserving your comments, provides the leaf-free model types, resolves the config path, parses accent colours, discovers project roots, and writes a starter config on request.
+**[config-core](https://github.com/lockyc/config-core)** — The shared config layer behind warden, curator, lector and flotilla — the window → group → tab container and its validation, comment-preserving edits of windows, groups and tabs, the house TOML formatter, the login-session cascade, config-path resolution, accent colours, project-root discovery and an on-request starter config.
 
 ## Dormant
 
