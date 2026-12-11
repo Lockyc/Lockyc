@@ -20,11 +20,11 @@
 
 **[cooee](https://github.com/lockyc/cooee)** — Google Meet in its own window, with an always-on-top window of the other people's faces that snaps to where you look. macOS menu-bar app (Tauri).
 
-**[jot](https://github.com/lockyc/jot)** — Hotkey-toggled macOS scratchpad — plain-text tabs, code-editor line ops, and text actions including stripping Claude's quote gutter
-
 **[roneo](https://github.com/lockyc/roneo)** — Fast macOS PDF viewer with a one-click print bar: single or double-sided, true 100% scale, no print dialog
 
 **[linkboy](https://github.com/lockyc/linkboy)** — Fast, keyboard-driven macOS reader for link-aggregator feeds on Miniflux — each item's page and its comments, in logged-in web views
+
+**[jot](https://github.com/lockyc/jot)** — Hotkey-toggled macOS scratchpad — plain-text tabs, code-editor line ops, and text actions including stripping Claude's quote gutter
 
 ## Tools
 
